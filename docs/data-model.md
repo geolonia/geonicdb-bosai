@@ -47,7 +47,7 @@
 **言語ごとのシングルトン**（`translationGroup` は固定値 `"current-alert-level"`）。
 
 - id例: `urn:ngsi-ld:bosai-AlertLevel:current-alert-level:ja`
-- `level` (Property\<integer\>, 1〜5)
+- `level` (Property\<integer\>, 0〜5。0 = 平時・発令なし)
 - `label` (Property\<string\>) — 例:「警戒レベル1：早期注意情報（平時）」
 - `body` (Property\<string\>, Markdown or 短文) — 例:「災害への心構えを高める」
 - 共通プロパティ

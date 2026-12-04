@@ -8,7 +8,14 @@ import { UI_STRINGS } from "@/config/ui-strings";
 
 describe("alert-colors", () => {
   it("defines all five alert levels with text colors", () => {
-    expect(Object.keys(ALERT_LEVEL_COLORS)).toEqual(["1", "2", "3", "4", "5"]);
+    expect(Object.keys(ALERT_LEVEL_COLORS)).toEqual([
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+    ]);
   });
 
   it("maps English banner severity variants from data-model.md", () => {

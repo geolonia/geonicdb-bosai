@@ -31,8 +31,8 @@ const FIXTURE_ALERT: BosaiAlertLevel = {
   type: "bosai-AlertLevel",
   language: "ja",
   translationGroup: "current-alert-level",
-  level: 1,
-  label: "警戒レベル1",
+  level: 0,
+  label: "警戒レベル0",
   body: "フィクスチャの警戒レベル本文です。",
   updatedAt: "2026-09-02T00:00:00+09:00",
 };
