@@ -1,5 +1,6 @@
 /** 内閣府公式警戒レベル配色（guidelines.md 1.2） */
 export const ALERT_LEVEL_COLORS = {
+  0: { bg: "#FFFFFF", text: "#1a1a1a", border: "#767676" },
   1: { bg: "#FFFFFF", text: "#1a1a1a", border: "#767676" },
   2: { bg: "#F2E700", text: "#1a1a1a", border: "#1a1a1a" },
   3: { bg: "#FF2800", text: "#FFFFFF", border: "#FF2800" },

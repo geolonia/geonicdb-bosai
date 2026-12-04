@@ -159,8 +159,13 @@ describe("parseAlertLevel", () => {
     expect(parseAlertLevel(base).level).toBe(1);
   });
 
-  it("rejects level 0", () => {
-    expect(() => parseAlertLevel({ ...base, level: 0 })).toThrow(
+  it("parses level 0 (normal / no alert issued)", () => {
+    expect(parseAlertLevel({ ...base, level: 0 }).level).toBe(0);
+  });
+
+  // near-miss: level -1 is out of range
+  it("rejects level -1", () => {
+    expect(() => parseAlertLevel({ ...base, level: -1 })).toThrow(
       /Invalid alert level/,
     );
   });

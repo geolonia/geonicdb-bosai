@@ -74,7 +74,7 @@ export type UiStrings = {
     notice: string;
   };
   alertLevelMeta: Record<
-    1 | 2 | 3 | 4 | 5,
+    0 | 1 | 2 | 3 | 4 | 5,
     { action: string; officialNote?: string }
   >;
 };
@@ -144,6 +144,7 @@ export const UI_STRINGS: Record<SiteLanguage, UiStrings> = {
       notice: "現在の状況",
     },
     alertLevelMeta: {
+      0: { action: "平時（警戒レベルの発令なし）" },
       1: { action: "災害への心構えを高める" },
       2: { action: "自らの避難行動を確認" },
       3: { action: "高齢者等は避難、他の人は準備" },
@@ -223,6 +224,7 @@ export const UI_STRINGS: Record<SiteLanguage, UiStrings> = {
       notice: "Current status",
     },
     alertLevelMeta: {
+      0: { action: "Normal conditions (no alert level issued)" },
       1: { action: "Prepare for disasters" },
       2: { action: "Check your evacuation plan" },
       3: { action: "Elderly should evacuate; others prepare" },
@@ -294,6 +296,7 @@ export const UI_STRINGS: Record<SiteLanguage, UiStrings> = {
       notice: "当前状况",
     },
     alertLevelMeta: {
+      0: { action: "平时（未发布警戒级别）" },
       1: { action: "提高防灾意识" },
       2: { action: "确认自己的避难行动" },
       3: { action: "老年人等请避难，其他人做好准备" },
@@ -370,6 +373,7 @@ export const UI_STRINGS: Record<SiteLanguage, UiStrings> = {
       notice: "Tình hình hiện tại",
     },
     alertLevelMeta: {
+      0: { action: "Bình thường (chưa ban bố cấp độ cảnh báo)" },
       1: { action: "Chuẩn bị tinh thần trước thiên tai" },
       2: { action: "Xác nhận hành động sơ tán của bạn" },
       3: {
@@ -446,6 +450,7 @@ export const UI_STRINGS: Record<SiteLanguage, UiStrings> = {
       notice: "현재 상황",
     },
     alertLevelMeta: {
+      0: { action: "평상시 (경계 단계 발령 없음)" },
       1: { action: "재해에 대한 대비 의식을 높이세요" },
       2: { action: "자신의 대피 행동을 확인하세요" },
       3: { action: "고령자 등은 대피, 다른 사람은 준비" },
